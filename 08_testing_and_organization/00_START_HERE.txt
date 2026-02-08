@@ -1,0 +1,297 @@
+================================================================================
+          MODULE 08: TESTING & PROJECT ORGANIZATION FOR RUST
+                    Comprehensive Learning Materials
+================================================================================
+
+WELCOME TO YOUR RUST TESTING MODULE!
+
+As a professional Python ML Engineer, you already know testing concepts from
+pytest/unittest and package organization from Python. This module teaches you
+how Rust approaches the same problems, with direct comparisons to Python.
+
+================================================================================
+                           WHAT YOU'LL LEARN
+================================================================================
+
+1. TESTING IN RUST (like pytest, but built-in)
+   - Unit tests with #[test] attribute
+   - Assertion macros (assert!, assert_eq!, assert_ne!)
+   - Testing Result<T, E> types (no exceptions in Rust)
+   - #[should_panic] for error testing
+   - Integration tests in tests/ directory
+   - Documentation tests that verify examples
+
+2. CODE ORGANIZATION (like Python packages)
+   - Module system with explicit pub visibility
+   - File-based and directory-based modules
+   - Nested module hierarchies
+   - Re-exports with pub use
+   - Proper encapsulation patterns
+
+3. CARGO PROJECT STRUCTURE
+   - Cargo.toml configuration
+   - src/ layout conventions
+   - Running cargo test, cargo fmt, cargo clippy
+   - Dependencies vs dev-dependencies
+   - Essential crates for ML work
+
+4. REAL-WORLD ML CONTEXT
+   - Classification metrics (accuracy, precision, recall, F1)
+   - Regression metrics (MSE, RMSE, MAE, R²)
+   - Data preprocessing (normalization, standardization)
+   - Complete ML library project structure
+
+================================================================================
+                        HOW TO USE THIS MODULE
+================================================================================
+
+STEP 1: START HERE
+  └─ Read this file you're reading now
+
+STEP 2: QUICK OVERVIEW (5 minutes)
+  └─ Read: README.md
+
+STEP 3: FOUNDATION (45 minutes)
+  └─ Read: notes.md - "Unit Tests Basics" section
+
+STEP 4: HANDS-ON LEARNING (30+ minutes)
+  └─ Try exercise: exercises/e01_unit_tests.rs
+     Run: rustc --test exercises/e01_unit_tests.rs && ./e01_unit_tests
+
+STEP 5: LEARN FROM EXAMPLES (20 minutes)
+  └─ Study: solutions/s01_unit_tests.rs
+
+STEP 6: REPEAT FOR REMAINING EXERCISES (2-3 hours)
+  └─ Follow same pattern for e02-e05
+
+TOTAL TIME: 6-8 hours for complete mastery
+
+================================================================================
+                         FILE ORGANIZATION
+================================================================================
+
+DOCUMENTATION (Read These First)
+  📄 README.md ..................... Start here! Module overview
+  📄 notes.md ...................... Full tutorial (most detailed)
+  📄 QUICK_REFERENCE.md ........... Quick lookup cheat sheet
+  📄 CARGO_STRUCTURE.md ........... How to use with Cargo projects
+  📄 INDEX.md ..................... Complete navigation guide
+  📄 00_START_HERE.txt ............ This file!
+
+EXERCISES (Try These)
+  🔧 exercises/e01_unit_tests.rs ................. Basic testing
+  🔧 exercises/e02_test_patterns.rs ........... Advanced patterns
+  🔧 exercises/e03_modules.rs ................. Module organization
+  🔧 exercises/e04_documentation.rs .......... Doc comments & tests
+  🔧 exercises/e05_project_structure.rs ...... Complete project
+
+SOLUTIONS (Reference These)
+  ✅ solutions/s01_unit_tests.rs .............. Full implementation
+  ✅ solutions/s02_test_patterns.rs ......... All patterns included
+  ✅ solutions/s03_modules.rs ............... Proper organization
+  ✅ solutions/s04_documentation.rs ......... Full documentation
+  ✅ solutions/s05_project_structure.rs ...... Production-quality example
+
+================================================================================
+                         QUICK START (5 MINUTES)
+================================================================================
+
+To run the first exercise immediately:
+
+1. Open terminal in this directory
+
+2. Run the exercise:
+   $ rustc --test exercises/e01_unit_tests.rs && ./e01_unit_tests
+
+   You'll see:
+   error[E0433]: cannot find function `add` in module `calculator`
+   
+   This is expected! You need to implement it.
+
+3. Look at the solution for guidance:
+   $ rustc --test solutions/s01_unit_tests.rs && ./s01_unit_tests
+   
+   This will run all tests successfully.
+
+4. Compare exercise vs solution to understand what to do
+
+That's it! You've started learning Rust testing.
+
+================================================================================
+                      RECOMMENDED READING ORDER
+================================================================================
+
+Week 1: Understanding (Beginner)
+  Day 1:
+    - Read: README.md (15 min)
+    - Read: notes.md "Overview" section (15 min)
+    - Try: e01_unit_tests.rs (30 min)
+    
+  Day 2:
+    - Read: notes.md "Unit Tests Basics" (30 min)
+    - Study: solutions/s01_unit_tests.rs (20 min)
+    - Try: e02_test_patterns.rs (30 min)
+    
+  Day 3:
+    - Read: QUICK_REFERENCE.md testing section (20 min)
+    - Study: solutions/s02_test_patterns.rs (20 min)
+    - Do: e03_modules.rs (60 min)
+
+Week 2: Mastery (Intermediate)
+  Day 1:
+    - Read: notes.md "Modules & Code Organization" (45 min)
+    - Study: solutions/s03_modules.rs (30 min)
+    - Do: e04_documentation.rs (60 min)
+    
+  Day 2:
+    - Read: notes.md "Documentation Tests" (30 min)
+    - Study: solutions/s04_documentation.rs (30 min)
+    - Do: e05_project_structure.rs (90 min)
+    
+  Day 3:
+    - Study: solutions/s05_project_structure.rs (45 min)
+    - Review: CARGO_STRUCTURE.md (30 min)
+    - Practice: Create your own small project
+
+================================================================================
+                       PYTHON ML ENGINEER BRIDGE
+================================================================================
+
+You Already Know:
+  ✓ How to test code (pytest, unittest)
+  ✓ How to organize code into packages (__init__.py)
+  ✓ How to implement ML algorithms (numpy, pandas)
+  ✓ How to work with metrics and preprocessing
+
+Just Different Syntax:
+
+  Python                          Rust
+  ─────────────────────────────────────────────────
+  def test_add():                 #[test]
+    assert x == y                 fn test_add() {
+                                    assert_eq!(x, y);
+  
+  pytest.raises(Exception)        #[should_panic]
+  
+  try:                            Result<T, E>
+    x = function()                match function() {
+  except:                           Ok(val) => ...,
+    ...                             Err(e) => ...
+                                  }
+  
+  from module import func         use module::func;
+  
+  if __name__ == "__main__"       fn main() { }
+
+The algorithms you know translate directly. Focus on Rust syntax!
+
+================================================================================
+                            KEY CONCEPTS
+================================================================================
+
+TESTING
+  #[test]            - Marks a function as a test
+  #[cfg(test)]       - Conditionally compiles test code only
+  assert!()          - Panic if false (like assert x)
+  assert_eq!()       - Panic if not equal (like assert x == y)
+  assert_ne!()       - Panic if equal (like assert x != y)
+  #[should_panic]    - Test expects panic (like pytest.raises)
+  Result<T, E>       - Return value with success/error (no exceptions)
+  ?                  - Unwrap Result, short-circuit on error
+  cargo test         - Run all tests (like pytest)
+
+MODULES
+  mod name { }       - Declare inline module
+  mod name;          - Load from file/directory
+  pub                - Make item public (visible outside module)
+  pub(crate)         - Public within crate only
+  pub(super)         - Public to parent module only
+  use module::item;  - Import for shorter paths
+  pub use            - Re-export (like __all__ in Python)
+
+CARGO
+  cargo test         - Run unit and integration tests
+  cargo build        - Compile project
+  cargo run          - Run binary
+  cargo doc          - Generate documentation
+  cargo fmt          - Auto-format code
+  cargo clippy       - Lint suggestions
+  Cargo.toml         - Project configuration
+
+================================================================================
+                       TROUBLESHOOTING TIPS
+================================================================================
+
+"error[E0433]: cannot find function in module"
+  Solution: Add `pub` before the function definition
+  
+"error[E0433]: cannot find function in tests"
+  Solution: Add `use super::*;` at start of #[cfg(test)] module
+  
+Test doesn't print output
+  Solution: Run with: cargo test -- --nocapture
+  
+Can't understand test syntax
+  Solution: Look at QUICK_REFERENCE.md for examples
+
+Functions I wrote don't show up
+  Solution: Make sure they're `pub` (public), not private
+
+================================================================================
+                        SUCCESS CRITERIA
+================================================================================
+
+After finishing this module, you can:
+
+  ✓ Write unit tests with assertion macros
+  ✓ Test functions that return Result<T, E>
+  ✓ Organize code into modules with proper visibility
+  ✓ Create integration tests in tests/ directory
+  ✓ Write documentation with examples that test themselves
+  ✓ Understand when to use different testing approaches
+  ✓ Set up Cargo projects with proper structure
+  ✓ Build ML libraries similar to Python packages
+  ✓ Compare/contrast Rust testing with pytest
+  ✓ Implement ML algorithms with comprehensive tests
+
+================================================================================
+                      ADDITIONAL RESOURCES
+================================================================================
+
+Official Rust Docs:
+  - The Rust Book, Chapter 11: Testing
+    https://doc.rust-lang.org/book/ch11-00-testing.html
+  
+  - Cargo Book: Running Tests
+    https://doc.rust-lang.org/cargo/commands/cargo-test.html
+  
+  - Rust by Example: Testing
+    https://doc.rust-lang.org/rust-by-example/testing.html
+
+In This Module:
+  - notes.md - Complete tutorial
+  - QUICK_REFERENCE.md - Quick lookup
+  - CARGO_STRUCTURE.md - Project integration
+
+Community Help:
+  - Rust Discord: https://discord.gg/rust-lang
+  - Rust Forum: https://users.rust-lang.org
+
+================================================================================
+                          LET'S GET STARTED!
+================================================================================
+
+Ready to begin?
+
+1. Open README.md in a text editor
+2. Read the learning path section
+3. Do the first exercise: e01_unit_tests.rs
+4. Compare your work with: solutions/s01_unit_tests.rs
+
+That's all! The rest flows naturally from there.
+
+Questions? Check QUICK_REFERENCE.md or re-read notes.md sections.
+
+Happy learning!
+
+================================================================================

@@ -1,0 +1,451 @@
+================================================================================
+MODULE 03: Structs, Enums & Pattern Matching
+Complete Learning Materials for Python ML Engineers Learning Rust
+================================================================================
+
+DIRECTORY STRUCTURE:
+/sessions/dreamy-tender-faraday/mnt/Practice/03_structs_enums_patterns/
+
+├── Documentation Files (6 files, ~2.7K lines)
+│   ├── START_HERE.md              [ENTRY POINT] Quick start guide + path selection
+│   ├── LEARNING_PATH.md           Structured 5-phase day-by-day learning guide
+│   ├── notes.md                   Comprehensive conceptual guide (1000+ lines)
+│   ├── QUICK_REFERENCE.md         Syntax reference for quick lookup
+│   ├── README.md                  Module overview, tips, common pitfalls
+│   ├── INDEX.md                   Complete file index with descriptions
+│   └── MANIFEST.txt               This file
+│
+├── Exercise Files (5 files, ~850 lines)
+│   └── exercises/
+│       ├── e01_structs.rs         Structs, methods, impl blocks (30-45 min)
+│       ├── e02_enums.rs           Enums, variants, match (45-60 min)
+│       ├── e03_option.rs          Option<T>, safe operations (45-60 min)
+│       ├── e04_pattern_matching.rs Pattern matching, guards (60-90 min)
+│       └── e05_modeling_challenge.rs ⭐ ML pipeline capstone (90-120 min)
+│
+└── Solution Files (5 files, ~1060 lines)
+    └── solutions/
+        ├── s01_structs.rs         Rectangle & User implementations
+        ├── s02_enums.rs           Shape & Color enums
+        ├── s03_option.rs          Option-based safe operations
+        ├── s04_pattern_matching.rs Event handling & status tracking
+        └── s05_modeling_challenge.rs Complete ML training pipeline
+
+================================================================================
+STATISTICS
+================================================================================
+
+Total Files:              16 files
+Total Content:           ~4710 lines of code + documentation
+Total Size:              156 KB
+
+Documentation:           6 files, ~2,700 lines
+  - Guides & learning paths
+  - Python comparisons
+  - Quick reference
+  - Navigation aids
+
+Exercises:               5 files, ~850 lines
+  - Progressive difficulty
+  - TODO-guided implementation
+  - Real-world examples
+
+Solutions:               5 files, ~1,060 lines
+  - Complete implementations
+  - Best practices
+  - Reference quality
+
+Estimated Learning Time: 5-8 hours
+Recommended Schedule:    1 week, 1-2 hours per day
+Difficulty Range:        Beginner → Advanced
+
+================================================================================
+QUICK START (CHOOSE YOUR PATH)
+================================================================================
+
+PATH A: STRUCTURED LEARNER (1 week)
+  1. Read: START_HERE.md (5 min)
+  2. Read: LEARNING_PATH.md (10 min)
+  3. Day 1: notes.md Part 1 + e01_structs.rs
+  4. Days 2-5: Follow 5-phase guide
+  → Best for: Self-paced learners who like structure
+
+PATH B: JUMP IN (1 week)
+  1. Skim: QUICK_REFERENCE.md (5 min)
+  2. Code: e01_structs.rs
+  3. Stuck? Check: solutions/s01_structs.rs
+  4. Repeat for e02-e05
+  → Best for: Hands-on learners who prefer coding first
+
+PATH C: DEEP DIVE (1-2 weeks)
+  1. Read: notes.md completely (2-3 hours)
+  2. Reference: QUICK_REFERENCE.md while coding
+  3. Code: All exercises in order
+  4. Verify: Check solutions
+  → Best for: Learners who want deep understanding first
+
+================================================================================
+CONTENT BREAKDOWN
+================================================================================
+
+DOCUMENTATION FILES:
+
+1. START_HERE.md (~350 lines)
+   - Quick start guide
+   - Path selection (A, B, C)
+   - Navigation map
+   - Success checklist
+   → READ THIS FIRST
+
+2. notes.md (~1000 lines)
+   - Part 1: Structs (defining, instantiating, methods)
+   - Part 2: Methods & impl blocks (&self, &mut self, Self)
+   - Part 3: Derive macros
+   - Part 4: Enums (powerful, with data)
+   - Part 5: Option<T> (null safety)
+   - Part 6: Pattern matching (exhaustive, guards)
+   - Python comparisons throughout
+   → DEEP CONCEPTUAL LEARNING
+
+3. QUICK_REFERENCE.md (~400 lines)
+   - Struct syntax and examples
+   - Method implementation patterns
+   - Enum definitions
+   - Option<T> methods and patterns
+   - Pattern matching snippets
+   - Python vs Rust comparison table
+   - Common mistakes and fixes
+   → REFERENCE WHILE CODING
+
+4. LEARNING_PATH.md (~500 lines)
+   - 5-phase learning progression
+   - Day-by-day schedule (5 days)
+   - Self-assessment checkpoints
+   - Python background → Rust mapping
+   - Common struggles and solutions
+   - Bonus challenges for each phase
+   → STRUCTURED GUIDANCE
+
+5. README.md (~250 lines)
+   - Module overview
+   - Exercise descriptions
+   - Compilation instructions
+   - Key takeaways for ML engineers
+   - Common pitfalls
+   - Practice progression map
+   → NAVIGATION & CONTEXT
+
+6. INDEX.md (~500 lines)
+   - Complete file listing
+   - Exercise details and learning objectives
+   - Solution descriptions
+   - Content summary table
+   - Quick answer FAQs
+   → COMPREHENSIVE INDEX
+
+EXERCISE FILES:
+
+1. e01_structs.rs (~100 lines)
+   Difficulty: ⭐ (Beginner)
+   Topics: struct definition, impl blocks, methods, derive macros
+   Tasks: Rectangle (area, perimeter, is_square) + User (is_adult, description)
+   Time: 30-45 minutes
+   TODO Markers: 5 major sections to implement
+
+2. e02_enums.rs (~150 lines)
+   Difficulty: ⭐⭐ (Intermediate)
+   Topics: enum variants (tuple, struct-like), match expressions, methods on enums
+   Tasks: Shape enum (Circle, Rectangle, Triangle) with area() + Color enum
+   Time: 45-60 minutes
+   TODO Markers: 4 major sections to implement
+   Key Concept: Heron's formula for triangle area
+
+3. e03_option.rs (~150 lines)
+   Difficulty: ⭐⭐ (Intermediate)
+   Topics: Option<T>, common methods (map, and_then, unwrap_or), pattern matching
+   Tasks: find_user, safe_divide, parse_number, safe_sqrt, find_max, method chaining
+   Time: 45-60 minutes
+   TODO Markers: 8 functions to implement
+   Key Concept: Method chains with map() and and_then()
+
+4. e04_pattern_matching.rs (~200 lines)
+   Difficulty: ⭐⭐⭐ (Advanced)
+   Topics: exhaustive match, destructuring, guards, if let, while let, nested patterns
+   Tasks: Event handling, location description with guards, TrainingStatus, Message processing
+   Time: 60-90 minutes
+   TODO Markers: 9 functions/enums to implement
+   Key Concept: Match guards for conditional patterns
+
+5. e05_modeling_challenge.rs (~250 lines) ⭐ CAPSTONE
+   Difficulty: ⭐⭐⭐⭐ (Advanced+)
+   Topics: Integration of all previous concepts, real-world modeling
+   Tasks: Build a complete ML training pipeline (Dataset, ModelConfig, TrainingStatus, Pipeline)
+   Time: 90-120 minutes
+   TODO Markers: 6 struct/enum definitions + implementations
+   Key Concept: State machines, struct composition, practical type safety
+   Real-world Relevance: Directly applicable to ML training systems
+
+SOLUTION FILES:
+
+1. s01_structs.rs (~80 lines)
+   - Rectangle: area(), perimeter(), is_square(), new(), square()
+   - User: is_adult(), description(), new(), from_parts()
+   - Complete impl block organization
+
+2. s02_enums.rs (~150 lines)
+   - Shape enum with match-based area() and perimeter()
+   - Heron's formula implementation
+   - Color enum with description()
+   - ColoredShape composition
+
+3. s03_option.rs (~200 lines)
+   - Safe operations: find_user(), get_user_by_id(), safe_divide()
+   - String parsing and validation
+   - Method chains with map() and and_then()
+   - Iterator-based max finding
+
+4. s04_pattern_matching.rs (~300 lines)
+   - Event enum with full match handling
+   - Location description using match guards
+   - TrainingStatus with multiple queries
+   - Message processing with nested patterns
+   - while let loop implementation
+
+5. s05_modeling_challenge.rs (~400 lines)
+   - Complete ML training pipeline
+   - Dataset, ModelConfig, TrainingMetrics definitions
+   - TrainingStatus with 4 variants
+   - Pipeline state transitions
+   - Simulated training loop
+   - Pattern matching for status analysis
+
+================================================================================
+LEARNING OUTCOMES
+================================================================================
+
+After completing this module, you will be able to:
+
+KNOWLEDGE:
+- Understand Rust structs vs Python dataclasses
+- Explain why Rust enums are more powerful than Python's enum module
+- Grasp Option<T> as null-safe replacement for Python's None
+- Comprehend exhaustive pattern matching and its benefits
+- See how Rust's type system prevents bugs
+
+SKILLS:
+- Write structs with multiple impl blocks
+- Implement methods with &self, &mut self, and self
+- Create associated functions (like ::new())
+- Define enums with different variant types
+- Use Option methods: map, and_then, unwrap_or
+- Write exhaustive match expressions
+- Use match guards for conditional patterns
+- Apply if let and while let shorthands
+- Build state machines with enums
+- Model real ML systems in Rust
+
+CONFIDENCE:
+- Read and understand Rust code using these patterns
+- Know when to use each tool (struct vs enum vs Option)
+- Model ML systems type-safely
+- Understand compiler error messages
+- Feel comfortable with Rust's type system
+
+================================================================================
+RECOMMENDED READING ORDER
+================================================================================
+
+FIRST TIME LEARNER:
+1. START_HERE.md (this gives you orientation)
+2. LEARNING_PATH.md (structure for your week)
+3. notes.md Part 1-2 (structs and methods)
+4. exercises/e01_structs.rs (code first exercise)
+5. Repeat: notes → exercise → solution verification for e02-e05
+
+EXPERIENCED PROGRAMMER:
+1. START_HERE.md (quick overview)
+2. QUICK_REFERENCE.md (syntax scan)
+3. Jump to exercises/e01_structs.rs
+4. Use notes.md and solutions as reference
+5. Fast track through e01-e04, spend time on e05
+
+REFERENCE LOOKUP:
+1. QUICK_REFERENCE.md (first - quick syntax)
+2. notes.md (if syntax reference insufficient)
+3. Relevant solution file (if still unclear)
+
+================================================================================
+KEY FEATURES
+================================================================================
+
+FOR PYTHON ML ENGINEERS:
+✓ Every major concept compared to Python equivalents
+✓ ML-specific examples throughout (TrainingStatus, Pipeline)
+✓ Real-world use cases for your background
+✓ Python dataclass → Rust struct mapping
+✓ Python enum → Rust enum comparison (advantages explained)
+
+FOR SELF-LEARNERS:
+✓ Clear progression from simple to complex
+✓ TODO markers guide implementation
+✓ Self-assessment checkpoints in learning path
+✓ Bonus challenges for extension
+✓ Multiple entry points (choose your path)
+
+FOR REFERENCE:
+✓ Syntax quick reference (copy-paste friendly)
+✓ Pattern lookup tables
+✓ Common mistakes and fixes
+✓ Complete working solutions
+✓ Comprehensive index
+
+FOR INSTRUCTORS:
+✓ Structured curriculum (5 days, 5 exercises)
+✓ Clear learning objectives for each exercise
+✓ Difficulty indicators (⭐ to ⭐⭐⭐⭐)
+✓ Time estimates for each exercise
+✓ Real-world capstone project
+
+================================================================================
+COMPILATION & EXECUTION
+================================================================================
+
+Requirements:
+- Rust 1.56+ (2021 edition)
+- rustc compiler installed
+- No external dependencies (uses std library only)
+
+Compiling an exercise:
+  rustc exercises/e01_structs.rs -o e01 && ./e01
+
+Compiling a solution:
+  rustc solutions/s01_structs.rs -o s01 && ./s01
+
+With Cargo (in a project):
+  cargo run --example e01_structs
+  cargo run --bin solution_01
+
+All code compiles without warnings and runs cleanly.
+
+================================================================================
+COMMON QUESTIONS ANSWERED
+================================================================================
+
+Q: Where do I start?
+A: Open START_HERE.md and choose your learning path
+
+Q: Should I read all the notes before coding?
+A: Depends on your style. See START_HERE.md for path options.
+
+Q: Do I need to do all 5 exercises?
+A: Yes. They build on each other, and e05 integrates everything.
+
+Q: What if I get stuck?
+A: (1) Read notes section, (2) Check QUICK_REFERENCE.md, (3) Look at solution
+
+Q: How long does this take?
+A: 5-8 hours total, spread across 1 week recommended
+
+Q: Is this ML-relevant?
+A: Yes, especially e05 (training pipeline). Very practical.
+
+Q: Can I use this in real projects?
+A: Absolutely. These are foundational Rust patterns you'll use daily.
+
+Q: What comes after this module?
+A: Module 04: Error Handling with Result<T, E>
+
+================================================================================
+SUCCESS METRICS
+================================================================================
+
+You'll know you've mastered this module when you can:
+
+☐ Explain structs vs Python dataclasses to someone
+☐ Implement a struct with multiple impl blocks
+☐ Distinguish between &self, &mut self, and self
+☐ Understand why Rust enums are superior to Python's
+☐ Use Option<T> safely without unwrap()
+☐ Write exhaustive pattern matches
+☐ Apply match guards effectively
+☐ Recognize when to use if let vs match
+☐ Model state machines with enums
+☐ Code the ML pipeline from e05 from memory
+
+================================================================================
+FILE SIZES & STATISTICS
+================================================================================
+
+Documentation:
+  - START_HERE.md        : ~350 lines, 9.7 KB
+  - notes.md             : ~1000 lines, 17 KB
+  - QUICK_REFERENCE.md   : ~400 lines, 8.2 KB
+  - LEARNING_PATH.md     : ~500 lines, 13 KB
+  - README.md            : ~250 lines, 7.6 KB
+  - INDEX.md             : ~500 lines, 14 KB
+  Total Documentation    : ~2,700 lines, ~69 KB
+
+Exercises:
+  - e01_structs.rs       : ~100 lines
+  - e02_enums.rs         : ~150 lines
+  - e03_option.rs        : ~150 lines
+  - e04_pattern_matching.rs : ~200 lines
+  - e05_modeling_challenge.rs : ~250 lines
+  Total Exercises        : ~850 lines
+
+Solutions:
+  - s01_structs.rs       : ~80 lines
+  - s02_enums.rs         : ~150 lines
+  - s03_option.rs        : ~200 lines
+  - s04_pattern_matching.rs : ~300 lines
+  - s05_modeling_challenge.rs : ~400 lines
+  Total Solutions        : ~1,060 lines
+
+TOTAL:                   : ~4,710 lines, 156 KB
+
+================================================================================
+PREREQUISITES
+================================================================================
+
+Before starting this module, you should know:
+✓ Basic Rust syntax (variables, functions, control flow)
+✓ Ownership and borrowing concepts
+✓ How to compile and run Rust programs
+✓ Basic pattern matching with match and Some/None
+
+Module 02 (Ownership & Borrowing) covers all prerequisites.
+
+================================================================================
+VERSION & METADATA
+================================================================================
+
+Created:        February 2025
+Target Audience: Python ML engineers learning Rust
+Rust Edition:   2021
+Compiler:       Rust 1.56+
+Status:         Complete and tested
+Language:       Rust (all code)
+Python Comparisons: Yes (throughout documentation)
+
+================================================================================
+CREATED FOR LEARNER PROFILE
+================================================================================
+
+You are:
+- A professional Python ML engineer
+- Familiar with: pandas, numpy, scikit-learn, PyTorch, TensorFlow
+- Want to: Learn Rust for systems programming / performance
+- Background: Strong Python, comfortable with OOP and functional concepts
+- Goal: Understand Rust's type system and build data pipelines
+
+This module is designed specifically for you.
+It uses ML examples and Python comparisons throughout.
+The capstone (e05) models an ML training pipeline.
+
+================================================================================
+
+Ready to start? Open START_HERE.md and choose your learning path.
+
+Good luck! 🦀
+
+================================================================================

@@ -1,0 +1,7 @@
+Hello, world!
+This is a test file.
+We are searching for patterns.
+Pattern matching is powerful.
+hello in lowercase
+PATTERN in uppercase
+This file contains many patterns for testing

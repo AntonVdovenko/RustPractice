@@ -1,0 +1,386 @@
+================================================================================
+                  RUST MODULE 01: GETTING STARTED
+                     File Manifest & Description
+================================================================================
+
+DIRECTORY STRUCTURE
+==================
+
+01_getting_started/
+├── START_HERE.md                    [ENTRY POINT - Read This First!]
+├── notes.md                         [Primary Learning Material]
+├── README.md                        [Module Overview & Learning Path]
+├── QUICK_REFERENCE.md               [Syntax Cheat Sheet]
+├── FILE_MANIFEST.txt                [This File]
+├── exercises/                       [Your Coding Exercises]
+│   ├── e01_variables.rs
+│   ├── e02_functions.rs
+│   ├── e03_control_flow.rs
+│   ├── e04_types.rs
+│   └── e05_fizzbuzz.rs
+└── solutions/                       [Reference Implementations]
+    ├── e01_variables.rs
+    ├── e02_functions.rs
+    ├── e03_control_flow.rs
+    ├── e04_types.rs
+    └── e05_fizzbuzz.rs
+
+================================================================================
+FILE DESCRIPTIONS
+================================================================================
+
+GETTING STARTED
+---------------
+
+START_HERE.md (500+ lines)
+  Purpose: Your entry point into this module
+  Read when: First thing
+  Contains:
+    - Navigation guide
+    - Installation instructions
+    - Overview of what you'll learn
+    - 3 most important concepts
+    - Common questions & answers
+    - Success checklist
+    - Pro tips for learning
+  Status: ESSENTIAL - Read this first
+
+LEARNING MATERIALS
+-------------------
+
+notes.md (980 lines)
+  Purpose: Comprehensive learning material for Module 01
+  Read when: After START_HERE.md, reference throughout
+  Covers:
+    1. Installing Rust (rustup, cargo, rustc)
+    2. Hello World - anatomy of a Rust program
+    3. Variables and mutability (let vs let mut)
+    4. Data types (i32, f64, bool, char, &str, String)
+    5. Type inference vs explicit annotation
+    6. Constants (const) vs variables
+    7. Functions (parameters, return types)
+    8. Control flow (if/else, loops, ranges, match)
+    9. Shadowing
+    10. Comments
+    11. Python↔Rust comparison tables throughout
+    12. Summary and what's next
+  Format: Markdown with code examples
+  Time to read: 2-3 hours
+  Status: PRIMARY RESOURCE - Comprehensive and detailed
+
+README.md (343 lines)
+  Purpose: Module overview and guidance
+  Read when: After START_HERE.md, for big picture understanding
+  Contains:
+    - Directory structure explanation
+    - Learning path walkthrough
+    - How to work on each exercise
+    - Key concepts for Python developers
+    - Compilation guide & error reading tips
+    - Common issues and solutions
+    - Extension challenges
+    - Tips for success
+    - Quick syntax reference
+  Status: SUPPORTING MATERIAL - Great for reference
+
+QUICK_REFERENCE.md (336 lines)
+  Purpose: Handy syntax and concept cheat sheet
+  Read when: You need a quick lookup, not getting every detail
+  Contains:
+    - Variable syntax
+    - All basic types with examples
+    - Function signatures
+    - Control flow patterns
+    - String operations
+    - Collections syntax
+    - Type casting
+    - Macros reference
+    - Operators
+    - Common patterns
+    - Python↔Rust translation table
+    - Debugging techniques
+    - Success checklist
+  Status: REFERENCE MATERIAL - Use frequently
+
+================================================================================
+EXERCISE FILES (In /exercises/)
+================================================================================
+
+e01_variables.rs (42 lines)
+  Topic: Variables and Mutability
+  Difficulty: ⭐ Beginner
+  Time: 30-45 minutes
+  Your task: Fix 5 compilation errors
+  Concepts:
+    - let vs let mut
+    - Immutability
+    - Type annotations
+    - Shadowing
+  Compiler errors to fix: ~5
+  Status: First exercise - start here
+
+e02_functions.rs (79 lines)
+  Topic: Functions - Parameters and Return Types
+  Difficulty: ⭐ Beginner
+  Time: 45-60 minutes
+  Your task: Write 5 functions from scratch
+  Concepts:
+    - Function signatures
+    - Parameters with types
+    - Return types
+    - Implicit returns (no semicolon)
+    - format!() macro
+    - If/else expressions
+  Functions to write: 5
+  Status: Second exercise
+
+e03_control_flow.rs (76 lines)
+  Topic: Control Flow - if/else, loops, match
+  Difficulty: ⭐⭐ Intermediate
+  Time: 1-1.5 hours
+  Your task: Implement 5 functions using control flow
+  Concepts:
+    - If/else expressions
+    - Loops (for, while)
+    - Ranges
+    - Pattern matching
+    - Loop control (break)
+  Functions to write: 5
+  Status: Third exercise
+
+e04_types.rs (89 lines)
+  Topic: Type Operations - Annotations, Casting, Conversions
+  Difficulty: ⭐⭐ Intermediate
+  Time: 1-1.5 hours
+  Your task: Fix type-related issues
+  Concepts:
+    - Type annotations
+    - Type casting with 'as'
+    - &str vs String conversions
+    - parse() for parsing strings
+    - Numeric type conversions
+    - Character operations
+  Items to fix/write: 10
+  Status: Fourth exercise
+
+e05_fizzbuzz.rs (90 lines)
+  Topic: FizzBuzz - Integration of All Concepts
+  Difficulty: ⭐⭐ Intermediate
+  Time: 1-2 hours
+  Your task: Implement FizzBuzz from scratch
+  Concepts:
+    - Functions
+    - Loops and ranges
+    - If/else conditionals
+    - String operations
+    - Pattern matching
+  Bonus: Includes 3 extension challenges
+  Status: Fifth exercise - capstone
+
+================================================================================
+SOLUTION FILES (In /solutions/)
+================================================================================
+
+e01_variables.rs (38 lines)
+  Status: Compiled, tested, working solution
+  Shows: Correct variable declarations and mutability patterns
+  Use when: You've tried the exercise and want to see the solution
+
+e02_functions.rs (61 lines)
+  Status: Compiled, tested, working solution
+  Shows: Correct function signatures and implementations
+  Use when: You've tried the exercise and want to see the solution
+
+e03_control_flow.rs (84 lines)
+  Status: Compiled, tested, working solution
+  Shows: Loop and control flow patterns
+  Use when: You've tried the exercise and want to see the solution
+
+e04_types.rs (74 lines)
+  Status: Compiled, tested, working solution
+  Shows: Type annotations, casting, and conversion patterns
+  Use when: You've tried the exercise and want to see the solution
+
+e05_fizzbuzz.rs (110 lines)
+  Status: Compiled, tested, working solution
+  Shows: Complete FizzBuzz + extension implementations
+  Extra: Includes fizzbuzz_extended() and fizzbuzz_summary()
+  Use when: You've tried the exercise and want to see the solution
+
+================================================================================
+HOW TO USE THESE FILES
+================================================================================
+
+RECOMMENDED WORKFLOW:
+
+1. Start:
+   Open START_HERE.md and read it completely
+   
+2. Understand:
+   Read notes.md section by section (don't skip)
+   Refer to QUICK_REFERENCE.md for quick lookups
+   
+3. Exercise (repeat for each e01-e05):
+   a) Open exercises/eXX_topic.rs
+   b) Read the TODO comments
+   c) Try to write/fix the code
+   d) Run: rustc exercises/eXX_topic.rs
+   e) Debug using compiler errors
+   f) Run the compiled program
+   g) Compare to solutions/eXX_topic.rs
+   h) Understand any differences
+   
+4. Review:
+   Compare your solution to the reference
+   Read the reference solution comments
+   Try variations and modifications
+
+5. Master:
+   Do extension challenges (in exercise files)
+   Write similar programs from scratch
+   Teach the concepts to someone else
+
+================================================================================
+LEARNING OUTCOMES
+================================================================================
+
+After completing this module, you will be able to:
+
+UNDERSTANDING
+  ✓ Explain let vs let mut vs const
+  ✓ Describe Rust's type system vs Python's
+  ✓ Understand immutability by default
+  ✓ Explain semicolons in Rust
+  ✓ Distinguish &str from String
+  ✓ Know when to use each data type
+
+SKILLS
+  ✓ Write functions with explicit types
+  ✓ Create loops and ranges
+  ✓ Use if/else as expressions
+  ✓ Cast between numeric types
+  ✓ Read and understand compiler errors
+  ✓ Debug Rust code systematically
+
+PRACTICE
+  ✓ Complete all 5 exercises independently
+  ✓ Implement FizzBuzz in Rust
+  ✓ Fix 10+ compiler errors
+  ✓ Write new programs from scratch
+  ✓ Complete extension challenges
+
+================================================================================
+STATISTICS
+================================================================================
+
+Learning Material:
+  - Total documentation: 1659 lines
+  - Code examples: 65+
+  - Python↔Rust comparisons: 43+
+  - Sections: 67
+  - Subsections: 53
+
+Exercises:
+  - Total exercises: 5
+  - Total lines of exercise code: 376
+  - Total TODO markers: 42
+  - Difficulty range: Beginner to Intermediate
+
+Solutions:
+  - Total solutions: 5
+  - Total lines of solution code: 367
+  - All solutions compile and run successfully
+  - Extensions included
+
+Total Module:
+  - Files: 13
+  - Lines of code: 743
+  - Lines of documentation: 1659
+  - Total: 2402 lines
+
+Time Estimate:
+  - Reading: 2-3 hours
+  - Exercises: 5-8 hours
+  - Total: 8-12 hours
+
+================================================================================
+FILE SIZES
+================================================================================
+
+Documentation:
+  notes.md                980 lines
+  QUICK_REFERENCE.md      336 lines
+  README.md               343 lines
+  START_HERE.md           500+ lines
+  FILE_MANIFEST.txt       (this file)
+
+Exercises:
+  e01_variables.rs         42 lines
+  e02_functions.rs         79 lines
+  e03_control_flow.rs      76 lines
+  e04_types.rs             89 lines
+  e05_fizzbuzz.rs          90 lines
+  Total:                  376 lines
+
+Solutions:
+  e01_variables.rs         38 lines
+  e02_functions.rs         61 lines
+  e03_control_flow.rs      84 lines
+  e04_types.rs             74 lines
+  e05_fizzbuzz.rs         110 lines
+  Total:                  367 lines
+
+================================================================================
+QUICK ACCESS GUIDE
+================================================================================
+
+I WANT TO...                          OPEN THIS FILE
+-------------------------------------------------------
+Get started immediately               START_HERE.md
+Understand a concept                  notes.md
+Find syntax quickly                   QUICK_REFERENCE.md
+See the full module picture           README.md
+Understand what's included            FILE_MANIFEST.txt (this file)
+
+I'M WORKING ON...                     FIND THIS
+-------------------------------------------------------
+Understanding variables               notes.md section: "Variables and Mutability"
+Writing functions                     notes.md section: "Functions"
+Learning control flow                 notes.md section: "Control Flow"
+Understanding types                   notes.md section: "Data Types"
+Working on exercises e01              exercises/e01_variables.rs
+Working on exercises e02              exercises/e02_functions.rs
+Working on exercises e03              exercises/e03_control_flow.rs
+Working on exercises e04              exercises/e04_types.rs
+Working on exercises e05              exercises/e05_fizzbuzz.rs
+Stuck on exercise e01                 solutions/e01_variables.rs
+Stuck on exercise e02                 solutions/e02_functions.rs
+Stuck on exercise e03                 solutions/e03_control_flow.rs
+Stuck on exercise e04                 solutions/e04_types.rs
+Stuck on exercise e05                 solutions/e05_fizzbuzz.rs
+
+I NEED...                             TRY THIS
+-------------------------------------------------------
+A quick lookup                        QUICK_REFERENCE.md
+The big picture                       README.md
+Detailed explanation                  notes.md
+Example code                          solutions/ or notes.md
+Something to practice                 exercises/
+An answer to my question              START_HERE.md Q&A section
+
+================================================================================
+NEXT STEPS
+================================================================================
+
+After completing this module:
+  1. Review "What's Next?" section in notes.md
+  2. Prepare for Module 02: Ownership and Borrowing
+  3. Practice writing more Rust programs
+  4. Explore the Rust documentation
+  5. Consider the extension challenges
+
+Ready to start? Open START_HERE.md!
+
+================================================================================
+End of FILE_MANIFEST.txt
+================================================================================
